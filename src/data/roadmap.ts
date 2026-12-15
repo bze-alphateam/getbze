@@ -466,7 +466,7 @@ export const roadmapData: Record<string, RoadmapItem[]> = {
                 "Governance can assign a new admin to any factory token, including tokens whose admin was renounced, so a token can be handed over to its DAO.",
                 "Fixes and improvements across trading rewards, fee payments and the burner.",
                 "Every upgrade is now validated by a full end-to-end test suite that runs the real chain software before release.",
-                "The DAO app at dao.getbze.com lets anyone create a DAO, propose, vote and manage its treasury.",
+                "DAOs are created in Factory. The DAO app at dao.getbze.com is where members propose, vote, manage the treasury and create SubDAOs.",
                 "Live on mainnet since block height 26,010,000 (December 2026)."
             ],
             quarter: "Q4",
