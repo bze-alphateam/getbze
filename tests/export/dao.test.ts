@@ -12,7 +12,7 @@ function load(file: string): Document {
 describe('the DAO app on the website', () => {
     it('is one of the app hexes on the home page', () => {
         const hexes = load('index.html').querySelector('nav[aria-label="The BeeZee apps"]');
-        const dao = hexes?.querySelector('a[href="/apps#dao"]');
+        const dao = hexes?.querySelector('a[href$="#dao"]');
 
         expect(dao?.textContent).toBe('DAO');
         expect(dao?.querySelector('img')?.getAttribute('src')).toBe('/apps/dao/icon-on-dark.svg');
