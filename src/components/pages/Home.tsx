@@ -291,7 +291,7 @@ export function HomeBody() {
                 <img className="ai" src="/apps/factory/icon-on-dark.svg" alt="" />
                 <strong style={{ fontSize: "17px" }}>Factory</strong>
               </div>
-              <span style={{ fontSize: "14px", color: "var(--muted)" }}>Where everything is made: tokens, pools, rewards and drops.</span>
+              <span style={{ fontSize: "14px", color: "var(--muted)" }}>Where everything is made: tokens, pools, rewards, drops and DAOs.</span>
               <a className="in-app" href="https://factory.getbze.com" target="_blank" rel="noopener" style={{ color: "#FFD970", marginTop: "auto" }}>Open Factory ↗</a>
             </div>
             <div className="card tool">

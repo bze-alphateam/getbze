@@ -32,7 +32,11 @@ describe('the DAO app on the website', () => {
         expect(doc.querySelector(`section#dao a[href="${DAO_URL}"]`)).not.toBeNull();
     });
 
-    it('is not offered in the Factory card, which cannot create one', () => {
-        expect(load('apps/index.html').querySelector('section#factory')?.textContent).not.toContain('A DAO');
+    it('is a live option in the Factory card, where DAOs are created', () => {
+        const factory = load('apps/index.html').querySelector('section#factory');
+        const row = [...(factory?.querySelectorAll('.fld') ?? [])].find((el) => el.textContent?.includes('A DAO'));
+
+        expect(row).toBeDefined();
+        expect(row?.textContent).not.toContain('Soon');
     });
 });

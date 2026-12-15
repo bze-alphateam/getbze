@@ -75,11 +75,12 @@ export function AppsBody() {
             <img className="ai" src="/apps/factory/icon-on-dark.svg" alt="" />
             <h2>Factory</h2>
           </div>
-          <p className="sub">The forge. Everything on BeeZee is made here: tokens, pools, rewards and drops, each with a guided wizard and no code.</p>
+          <p className="sub">The forge. Everything on BeeZee is made here: tokens, pools, rewards, drops and DAOs, each with a guided wizard and no code.</p>
           <ul>
             <li><b style={{ background: "#FFC933" }} />Tokens with your name, logo and colours</li>
             <li><b style={{ background: "#FFC933" }} />Pools and order books, so people can trade</li>
             <li><b style={{ background: "#FFC933" }} />Staking rewards, trading prizes, airdrops and raffles</li>
+            <li><b style={{ background: "#FFC933" }} />DAOs, run by members or by token stakers</li>
           </ul>
           <div style={{ display: "flex", alignItems: "center", gap: "16px", flexWrap: "wrap" }}>
             <a className="go" href="https://factory.getbze.com" target="_blank" rel="noopener" style={{ color: "#FFD970" }}>Open Factory ↗</a>
@@ -103,6 +104,10 @@ export function AppsBody() {
           </div>
           <div className="fld">
             <span>An airdrop or raffle</span>
+            <span>→</span>
+          </div>
+          <div className="fld">
+            <span>A DAO</span>
             <span>→</span>
           </div>
           <a className="pbtn" href="https://factory.getbze.com" target="_blank" rel="noopener" aria-label="Start in Factory (opens factory.getbze.com)" style={{ background: "var(--fct-btn)", color: "#1A1200" }}>Start</a>
@@ -221,7 +226,8 @@ export function AppsBody() {
           </div>
           <p className="sub">For communities that want to run things together, with a shared treasury and a vote on every move.</p>
           <ul>
-            <li><b style={{ background: "#8F8CFF" }} />Create a DAO for your token, team or club</li>
+            <li><b style={{ background: "#8F8CFF" }} />DAOs for a token, team or club, created in Factory</li>
+            <li><b style={{ background: "#8F8CFF" }} />SubDAOs, created by a DAO through a proposal</li>
             <li><b style={{ background: "#8F8CFF" }} />Members or stakers vote on every proposal</li>
             <li><b style={{ background: "#8F8CFF" }} />A shared treasury, spent through proposals</li>
             <li><b style={{ background: "#8F8CFF" }} />Every proposal and vote is public, on chain</li>
