@@ -280,7 +280,7 @@ export function HomeBody() {
               <span>{"Rewards & prizes"}</span>
               <span>{"Airdrops & raffles"}</span>
               <span>{"Holders & activity"}</span>
-              <span className="later">Governance<em>Coming soon</em></span>
+              <span>Governance</span>
             </div>
             <a className="in-app" href="https://communities.getbze.com" target="_blank" rel="noopener" style={{ position: "relative", color: "#7FE3A8", marginTop: "auto" }}>Open Communities ↗</a>
           </div>
@@ -325,7 +325,7 @@ export function HomeBody() {
         </div>
         <div className="card" style={{ marginTop: "16px", padding: "16px 20px", display: "flex", alignItems: "center", gap: "14px", flexWrap: "wrap" }}>
           <img className="ai" src="/apps/dao/icon-small-on-dark.svg" alt="" style={{ width: "32px", height: "32px" }} />
-          <span style={{ fontSize: "14px", color: "var(--muted)", flex: "1", minWidth: "200px" }}><strong style={{ color: "var(--text)" }}>DAO</strong> · for groups that decide together. Propose, vote and share a treasury.</span>
+          <span style={{ fontSize: "14px", color: "var(--muted)", flex: "1", minWidth: "200px" }}><strong style={{ color: "var(--text)" }}>DAO</strong> · for groups that decide together. Create a DAO, propose, vote and share a treasury.</span>
           <a className="in-app" href="https://dao.getbze.com" target="_blank" rel="noopener" style={{ color: "#B4B2FF" }}>Open DAO ↗</a>
         </div>
         <div className="card" style={{ marginTop: "12px", padding: "16px 20px", display: "flex", alignItems: "center", gap: "14px", flexWrap: "wrap" }}>

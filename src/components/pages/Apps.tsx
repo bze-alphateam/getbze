@@ -29,7 +29,7 @@ export function AppsBody() {
           <ul>
             <li><b style={{ background: "#3DD07A" }} />Trade it, stake it and pay fees in it, all in one place</li>
             <li><b style={{ background: "#3DD07A" }} />Rewards, prizes, airdrops and raffles for its members</li>
-            <li><b style={{ background: "#3DD07A" }} />Holders and activity at a glance, governance coming soon</li>
+            <li><b style={{ background: "#3DD07A" }} />Holders, activity and governance at a glance</li>
           </ul>
           <div style={{ display: "flex", alignItems: "center", gap: "16px", flexWrap: "wrap" }}>
             <a className="go" href="https://communities.getbze.com" target="_blank" rel="noopener" style={{ color: "#7FE3A8" }}>Open Communities ↗</a>
@@ -221,6 +221,7 @@ export function AppsBody() {
           </div>
           <p className="sub">For communities that want to run things together, with a shared treasury and a vote on every move.</p>
           <ul>
+            <li><b style={{ background: "#8F8CFF" }} />Create a DAO for your token, team or club</li>
             <li><b style={{ background: "#8F8CFF" }} />Members or stakers vote on every proposal</li>
             <li><b style={{ background: "#8F8CFF" }} />A shared treasury, spent through proposals</li>
             <li><b style={{ background: "#8F8CFF" }} />Every proposal and vote is public, on chain</li>
