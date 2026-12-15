@@ -38,7 +38,7 @@ export function HomeBody() {
           <Link className="hx hx-app" href="/apps#staking" style={{ left: "224px", top: "242px" }}><img src="/apps/staking/icon-on-dark.svg" alt="" width={44} height={44} />Staking</Link>
           <Link className="hx hx-app" href="/apps#burner" style={{ left: "96px", top: "242px" }}><img src="/apps/burner/icon-on-dark.svg" alt="" width={44} height={44} />Burner</Link>
           <Link className="hx hx-app" href="/apps#factory" style={{ left: "224px", top: "20px" }}><img src="/apps/factory/icon-on-dark.svg" alt="" width={44} height={44} />Factory</Link>
-          <Link className="hx hx-app" href="/apps#explorer" style={{ left: "96px", top: "20px" }}><img src="/apps/explorer/icon-on-dark.svg" alt="" width={44} height={44} />Explorer</Link>
+          <Link className="hx hx-app" href="/apps#dao" style={{ left: "96px", top: "20px" }}><img src="/apps/dao/icon-on-dark.svg" alt="" width={44} height={44} />DAO</Link>
         </nav>
       </div>
     </section>
@@ -170,8 +170,8 @@ export function HomeBody() {
               <span className="d">Send HRB to every holder.</span>
               <a className="in-app" href="https://factory.getbze.com" target="_blank" rel="noopener" style={{ color: "#FFD970" }}>Factory ↗</a>
             </div>
-            <div className="stop soon">
-              <span className="pin" style={{ background: "var(--inset)", border: "1px solid var(--line)", boxSizing: "border-box" }}><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A3ACB9" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <div className="stop">
+              <span className="pin" style={{ background: "var(--dao)" }}><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
   <path d="M4 12h16v8H4z" />
   <path d="M8.5 3.5h7v8h-7z" />
   <path d="M10.2 7.6l1.3 1.3 2.4-2.6" />
@@ -179,7 +179,7 @@ export function HomeBody() {
               <span className="n">04</span>
               <strong>Vote together</strong>
               <span className="d">A DAO with a shared treasury.</span>
-              <span className="chip">Coming soon</span>
+              <a className="in-app" href="https://dao.getbze.com" target="_blank" rel="noopener" style={{ color: "#B4B2FF" }}>DAO ↗</a>
             </div>
             <div className="goal">
               <span className="t">Goal</span>
@@ -280,7 +280,7 @@ export function HomeBody() {
               <span>{"Rewards & prizes"}</span>
               <span>{"Airdrops & raffles"}</span>
               <span>{"Holders & activity"}</span>
-              <span className="later">Governance<em>Coming soon</em></span>
+              <span>Governance</span>
             </div>
             <a className="in-app" href="https://communities.getbze.com" target="_blank" rel="noopener" style={{ position: "relative", color: "#7FE3A8", marginTop: "auto" }}>Open Communities ↗</a>
           </div>
@@ -291,7 +291,7 @@ export function HomeBody() {
                 <img className="ai" src="/apps/factory/icon-on-dark.svg" alt="" />
                 <strong style={{ fontSize: "17px" }}>Factory</strong>
               </div>
-              <span style={{ fontSize: "14px", color: "var(--muted)" }}>Where everything is made: tokens, pools, rewards and drops.</span>
+              <span style={{ fontSize: "14px", color: "var(--muted)" }}>Where everything is made: tokens, pools, rewards, drops and DAOs.</span>
               <a className="in-app" href="https://factory.getbze.com" target="_blank" rel="noopener" style={{ color: "#FFD970", marginTop: "auto" }}>Open Factory ↗</a>
             </div>
             <div className="card tool">
@@ -324,6 +324,11 @@ export function HomeBody() {
           </div>
         </div>
         <div className="card" style={{ marginTop: "16px", padding: "16px 20px", display: "flex", alignItems: "center", gap: "14px", flexWrap: "wrap" }}>
+          <img className="ai" src="/apps/dao/icon-small-on-dark.svg" alt="" style={{ width: "32px", height: "32px" }} />
+          <span style={{ fontSize: "14px", color: "var(--muted)", flex: "1", minWidth: "200px" }}><strong style={{ color: "var(--text)" }}>DAO</strong> · for groups that decide together. Create a DAO, propose, vote and share a treasury.</span>
+          <a className="in-app" href="https://dao.getbze.com" target="_blank" rel="noopener" style={{ color: "#B4B2FF" }}>Open DAO ↗</a>
+        </div>
+        <div className="card" style={{ marginTop: "12px", padding: "16px 20px", display: "flex", alignItems: "center", gap: "14px", flexWrap: "wrap" }}>
           <img className="ai" src="/apps/explorer/icon-small-on-dark.svg" alt="" style={{ width: "32px", height: "32px" }} />
           <span style={{ fontSize: "14px", color: "var(--muted)", flex: "1", minWidth: "200px" }}><strong style={{ color: "var(--text)" }}>Explorer</strong> · for the curious. See every move on the chain, in plain words.</span>
           <a className="in-app" href="https://explorer.getbze.com" target="_blank" rel="noopener" style={{ color: "#C9D0DA" }}>Open Explorer ↗</a>

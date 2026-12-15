@@ -445,6 +445,34 @@ export const roadmapData: Record<string, RoadmapItem[]> = {
             quarter: "Q4",
         },
         {
+            id: "2026-3",
+            title: "BZE Blockchain: Blockchain Upgrade",
+            status: DONE,
+            children: [
+                "Cosmos SDK 0.53 & IBC v10",
+                "Native DAO module",
+                "Token Addons: Fees, Community Pool & Fixed Supply",
+                "Faster order book",
+                "IBC rate limiting",
+                "Governance-assigned token admins"
+            ],
+            description: "Core infrastructure upgrade plus native DAOs, token addons and a faster order book.",
+            details: [
+                "Moves the chain to Cosmos SDK 0.53 and IBC v10, keeping BeeZee on a supported, security-maintained foundation. Unused modules are removed to keep the chain lean.",
+                "Native DAO module: communities can create DAOs with a fixed list of members or with voting power based on staking, submit and vote on proposals, and manage a shared treasury.",
+                "Token addons: creators can set custom transfer fees that go to their token's own community pool, to fund development and marketing, and can lock a token's supply so no more can ever be minted.",
+                "Faster order book: orders are matched inside the transaction that places them instead of waiting for the end of the block, so trades settle right away.",
+                "IBC rate limiting caps how much of a token can move in or out over IBC in a given period, limiting the damage if a connected chain is ever compromised.",
+                "Governance can assign a new admin to any factory token, including tokens whose admin was renounced, so a token can be handed over to its DAO.",
+                "Fixes and improvements across trading rewards, fee payments and the burner.",
+                "Every upgrade is now validated by a full end-to-end test suite that runs the real chain software before release.",
+                "DAOs are created in Factory. The DAO app at dao.getbze.com is where members propose, vote, manage the treasury and create SubDAOs.",
+                "Live on mainnet since block height 26,010,000 (December 2026)."
+            ],
+            quarter: "Q4",
+            version: "v8.3.0"
+        },
+        {
             id: "2026-0-2",
             title: "CoinTrunk.io: Payment Processor",
             status: IN_PROGRESS,
@@ -465,33 +493,6 @@ export const roadmapData: Record<string, RoadmapItem[]> = {
                 "The program can be customized by token creators to bootstrap liquidity for their own markets, creating a thriving trading ecosystem."
             ],
             quarter: "Q4",
-        },
-        {
-            id: "2026-3",
-            title: "BZE Blockchain: Blockchain Upgrade",
-            status: TESTING,
-            children: [
-                "Cosmos SDK 0.53 & IBC v10",
-                "Native DAO module",
-                "Token Addons: Fees, Community Pool & Fixed Supply",
-                "Faster order book",
-                "IBC rate limiting",
-                "Governance-assigned token admins"
-            ],
-            description: "Core infrastructure upgrade plus native DAOs, token addons and a faster order book.",
-            details: [
-                "Moves the chain to Cosmos SDK 0.53 and IBC v10, keeping BeeZee on a supported, security-maintained foundation. Unused modules are removed to keep the chain lean.",
-                "Native DAO module: communities can create DAOs with a fixed list of members or with voting power based on staking, submit and vote on proposals, and manage a shared treasury.",
-                "Token addons: creators can set custom transfer fees that go to their token's own community pool, to fund development and marketing, and can lock a token's supply so no more can ever be minted.",
-                "Faster order book: orders are matched inside the transaction that places them instead of waiting for the end of the block, so trades settle right away.",
-                "IBC rate limiting caps how much of a token can move in or out over IBC in a given period, limiting the damage if a connected chain is ever compromised.",
-                "Governance can assign a new admin to any factory token, including tokens whose admin was renounced, so a token can be handed over to its DAO.",
-                "Fixes and improvements across trading rewards, fee payments and the burner.",
-                "Every upgrade is now validated by a full end-to-end test suite that runs the real chain software before release.",
-                "The upgrade is complete and currently being tested on testnet."
-            ],
-            quarter: "Q4",
-            version: "v8.3.0"
         },
         {
             id: "2026-beepocket",
