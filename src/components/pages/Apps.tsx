@@ -12,6 +12,7 @@ export function AppsBody() {
           <a className="jump" href="#dex"><img src="/apps/dex/icon-small-on-dark.svg" alt="" width={20} height={20} />DEX</a>
           <a className="jump" href="#burner"><img src="/apps/burner/icon-small-on-dark.svg" alt="" width={20} height={20} />Burner</a>
           <a className="jump" href="#staking"><img src="/apps/staking/icon-small-on-dark.svg" alt="" width={20} height={20} />Staking</a>
+          <a className="jump" href="#dao"><img src="/apps/dao/icon-small-on-dark.svg" alt="" width={20} height={20} />DAO</a>
           <a className="jump" href="#explorer"><img src="/apps/explorer/icon-small-on-dark.svg" alt="" width={20} height={20} />Explorer</a>
         </nav>
       </div>
@@ -103,10 +104,6 @@ export function AppsBody() {
           <div className="fld">
             <span>An airdrop or raffle</span>
             <span>→</span>
-          </div>
-          <div className="fld" style={{ opacity: ".5" }}>
-            <span>A DAO</span>
-            <span>Soon</span>
           </div>
           <a className="pbtn" href="https://factory.getbze.com" target="_blank" rel="noopener" aria-label="Start in Factory (opens factory.getbze.com)" style={{ background: "var(--fct-btn)", color: "#1A1200" }}>Start</a>
         </div>
@@ -213,6 +210,42 @@ export function AppsBody() {
             <span style={{ color: "#D2AEEC" }}>2 to vote on</span>
           </div>
           <a className="pbtn" href="https://staking.getbze.com" target="_blank" rel="noopener" aria-label="Stake in Staking (opens staking.getbze.com)" style={{ background: "var(--stk-btn)", color: "#fff" }}>Stake</a>
+        </div>
+      </section>
+      <section id="dao" className="app">
+        <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
+          <span className="who" style={{ marginBottom: "-8px" }}>For deciding together</span>
+          <div style={{ display: "flex", alignItems: "center", gap: "14px" }}>
+            <img className="ai" src="/apps/dao/icon-on-dark.svg" alt="" />
+            <h2>DAO</h2>
+          </div>
+          <p className="sub">For communities that want to run things together, with a shared treasury and a vote on every move.</p>
+          <ul>
+            <li><b style={{ background: "#8F8CFF" }} />Members or stakers vote on every proposal</li>
+            <li><b style={{ background: "#8F8CFF" }} />A shared treasury, spent through proposals</li>
+            <li><b style={{ background: "#8F8CFF" }} />Every proposal and vote is public, on chain</li>
+          </ul>
+          <div style={{ display: "flex", alignItems: "center", gap: "16px", flexWrap: "wrap" }}>
+            <a className="go" href="https://dao.getbze.com" target="_blank" rel="noopener" style={{ color: "#B4B2FF" }}>Open DAO ↗</a>
+            <span className="url">dao.getbze.com</span>
+          </div>
+        </div>
+        <div className="pv">
+          <div className="glow" style={{ background: "radial-gradient(70% 80% at 30% 0%,rgba(143,140,255,0.16),rgba(10,12,16,0) 70%)" }} />
+          <strong style={{ fontSize: "15px" }}>Harbor Club DAO</strong>
+          <div className="fld">
+            <span>Voters</span>
+            <span>HRB stakers</span>
+          </div>
+          <div className="fld">
+            <span>Treasury</span>
+            <span>48,000 HRB</span>
+          </div>
+          <div className="fld">
+            <span>Fund a holders airdrop</span>
+            <span style={{ color: "#B4B2FF" }}>Voting</span>
+          </div>
+          <a className="pbtn" href="https://dao.getbze.com" target="_blank" rel="noopener" aria-label="Vote in DAO (opens dao.getbze.com)" style={{ background: "var(--dao-btn)", color: "#fff" }}>Vote</a>
         </div>
       </section>
       <section id="explorer" className="app">

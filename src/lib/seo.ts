@@ -40,7 +40,7 @@ export const PAGES = {
     apps: {
         path: '/apps/',
         title: 'Token Launchpad, DEX and Staking Apps | BeeZee',
-        description: 'Create a token in Factory, trade it on the DEX, burn it, stake BZE and give your community its own page. BeeZee apps that work together.',
+        description: 'Create a token in Factory, trade it on the DEX, burn it, stake BZE, run a DAO and give your community its own page. BeeZee apps that work together.',
     },
     bze: {
         path: '/bze/',
